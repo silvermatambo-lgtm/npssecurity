@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-label="NPS Security Services logo">
+  <rect width="920" height="260" fill="none"/>
+  <g transform="translate(20 18)">
+    <ellipse cx="112" cy="88" rx="84" ry="68" fill="#111827" stroke="#d84b3e" stroke-width="8"/>
+    <path d="M73 38c20-22 57-22 78 0" fill="none" stroke="#d84b3e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M112 15l8 18 20 2-15 13 5 20-18-11-18 11 5-20-15-13 20-2z" fill="#f2cf22"/>
+    <text x="112" y="105" text-anchor="middle" font-family="Arial Black,Arial" font-size="60" font-weight="900" fill="#54b967">N</text>
+    <text x="111" y="105" text-anchor="middle" dx="38" font-family="Arial Black,Arial" font-size="60" font-weight="900" fill="#f2cf22">S</text>
+    <text x="111" y="105" text-anchor="middle" dy="-42" font-family="Arial Black,Arial" font-size="44" font-weight="900" fill="#e24b3f">P</text>
+    <path d="M45 164h134" stroke="#d84b3e" stroke-width="7"/><path d="M45 176h134" stroke="#54b967" stroke-width="7"/><path d="M45 188h134" stroke="#f2cf22" stroke-width="7"/>
+  </g>
+  <g transform="translate(240 42)">
+    <text x="0" y="65" font-family="Arial Black,Arial" font-size="76" font-weight="900" fill="#111827">N.P.S</text>
+    <text x="0" y="120" font-family="Arial,Helvetica" font-size="40" font-weight="800" letter-spacing="6" fill="#d84b3e">SECURITY SERVICES</text>
+    <text x="2" y="161" font-family="Arial,Helvetica" font-size="22" font-weight="700" letter-spacing="3" fill="#4b5563">PROFESSIONAL SECURITY • TRUSTED PROTECTION</text>
+  </g>
+</svg>
